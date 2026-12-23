@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+cv mau.pdf
+TB_Cuoc_thi_ePortfolio_UTE_VNNIC_2026_Final.pdf
